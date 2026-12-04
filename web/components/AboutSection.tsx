@@ -10,7 +10,7 @@ export function AboutSection() {
           <h2 className="mt-2 font-display text-4xl">An independent iOS lab, not an agency.</h2>
           <p className="mt-4 text-mute">
             AnviLabs designs, builds, and ships its own apps. We do not sell websites, retainers, or client campaigns.
-            GradMate is the first product out of the studio; North and Harbor are still in the lab.
+            GradMate is our first app in development. North and Harbor are still in the lab.
           </p>
           <p className="mt-4 text-mute">
             The studio is led by Pradeep Reddy Kumbam. Product, design, and Swift live in the same loop so a résumé

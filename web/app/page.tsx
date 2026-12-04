@@ -17,8 +17,9 @@ export default function HomePage() {
             One tap for an ATS-ready resume and cover letter. A Pomodoro timer on top of a deadline-aware task list.
             Peer study chat when you need a buddy, not another group thread.
           </p>
-          <StoreActions className="mt-8" />
-          <p className="mt-4 text-sm text-mute">Scan the QR from Join Beta or the App Store badge with your iPhone.</p>
+          <p className="mt-5 text-sm font-semibold text-accent">In development</p>
+          <StoreActions className="mt-4" />
+          <p className="mt-4 text-sm text-mute">The beta isn’t open yet. Email us if you’d like to test it when it’s ready.</p>
         </div>
         <PhoneMock />
       </section>
