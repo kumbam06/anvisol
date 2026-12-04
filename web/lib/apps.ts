@@ -7,7 +7,9 @@ export const studio = {
   site: "https://anvilabs.com"
 };
 
-export type AppStatus = "active" | "lab";
+export const betaInterestHref = `mailto:${studio.email}?subject=${encodeURIComponent("GradMate beta interest")}`;
+
+export type AppStatus = "development" | "lab";
 
 export type StudioApp = {
   slug: string;
@@ -23,7 +25,7 @@ export const apps: StudioApp[] = [
     slug: "gradmate",
     name: "GradMate",
     platform: "iOS 17+",
-    status: "active",
+    status: "development",
     summary:
       "ATS resume and cover letters in one tap, Pomodoro focus with a deadline-aware task list, and in-app study chat.",
     href: "/#gradmate"

@@ -12,7 +12,7 @@ export default function SupportPage() {
       <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Help</p>
       <h1 className="mt-2 font-display text-5xl">Support</h1>
       <p className="mt-4 text-mute">
-        GradMate questions, beta access, and privacy requests all go to the studio inbox. We read mail ourselves.
+        GradMate questions, beta interest, and privacy requests all go to the studio inbox. We read mail ourselves.
       </p>
       <div className="mt-10 grid gap-4">
         <a
