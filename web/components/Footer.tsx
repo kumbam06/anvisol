@@ -11,7 +11,7 @@ export function Footer() {
         <div>
           <p className="font-display text-2xl">AnviLabs</p>
           <p className="mt-2 max-w-xs text-sm text-mute">
-            Independent product studio. We ship our own iOS apps, starting with GradMate.
+            Independent iPhone app studio. Building Reel Studio.
           </p>
         </div>
         <div className="text-sm">
@@ -19,13 +19,12 @@ export function Footer() {
           <ul className="mt-3 grid gap-2 text-mute">
             <li>
               <Link className="hover:text-ink" href="/privacy/">
-                Privacy Policy
+                Privacy inquiries
               </Link>
-              <span className="mt-1 block text-xs">Career data stays yours — see how we handle résumés and chat.</span>
             </li>
             <li>
               <Link className="hover:text-ink" href="/terms/">
-                Terms of Service
+                App license
               </Link>
             </li>
           </ul>
@@ -57,7 +56,7 @@ export function Footer() {
         </div>
       </div>
       <p className="border-t border-line px-4 py-4 text-center text-xs text-mute">
-        © {year} AnviLabs. GradMate is an AnviLabs product.
+        © {year} AnviLabs. Reel Studio is an AnviLabs product.
       </p>
     </footer>
   );

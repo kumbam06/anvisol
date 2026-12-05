@@ -1,35 +1,15 @@
 import type { Metadata } from "next";
-import { studio } from "@/lib/apps";
+import Link from "next/link";
 
-export const metadata: Metadata = {
-  title: "Terms of Service"
-};
+export const metadata: Metadata = { title: "App license", robots: { index: false, follow: true } };
 
 export default function TermsPage() {
   return (
     <main className="mx-auto max-w-3xl px-4 py-16">
-      <h1 className="font-display text-5xl">Terms of Service</h1>
-      <div className="mt-8 space-y-5 text-sm leading-relaxed text-mute">
-        <p>
-          GradMate is an AnviLabs iOS app. Beta builds may change, break, or be withdrawn. The App Store version, when
-          listed, is licensed to you under Apple’s Licensed Application End User License Agreement and these terms.
-        </p>
-        <p>
-          You own the text you enter (tasks, résumé content, chat). You grant AnviLabs a limited license to host that
-          content solely to operate GradMate. Do not upload content you do not have the right to use.
-        </p>
-        <p>
-          AnviLabs is not a law firm, career counselor, or employer. ATS formatting helps structure a document; it does
-          not guarantee interviews or jobs.
-        </p>
-        <p>
-          Questions:{" "}
-          <a className="text-accent underline" href={`mailto:${studio.email}`}>
-            {studio.email}
-          </a>
-          .
-        </p>
-      </div>
+      <h1 className="font-display text-4xl">App license</h1>
+      <p className="mt-4 text-mute">Reel Studio is in development and is not yet available on the App Store.</p>
+      <a className="mt-5 block font-semibold text-accent underline underline-offset-4" href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Read Apple’s standard app license</a>
+      <Link className="mt-4 inline-block text-accent underline underline-offset-4" href="/support/">Contact AnviLabs</Link>
     </main>
   );
 }

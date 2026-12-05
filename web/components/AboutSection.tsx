@@ -7,14 +7,12 @@ export function AboutSection() {
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-20 md:grid-cols-2 md:items-start">
         <div>
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">About</p>
-          <h2 className="mt-2 font-display text-4xl">An independent iOS lab, not an agency.</h2>
+          <h2 className="mt-2 font-display text-4xl">An independent iOS studio.</h2>
           <p className="mt-4 text-mute">
-            AnviLabs designs, builds, and ships its own apps. We do not sell websites, retainers, or client campaigns.
-            GradMate is our first app in development. North and Harbor are still in the lab.
+            AnviLabs builds its own iPhone apps. Right now we’re focused on Reel Studio.
           </p>
           <p className="mt-4 text-mute">
-            The studio is led by Pradeep Reddy Kumbam. Product, design, and Swift live in the same loop so a résumé
-            field and a chat thread stay consistent on device.
+            Pradeep Reddy Kumbam leads the studio and builds Reel Studio for people who make short videos regularly.
           </p>
         </div>
         <aside className="rounded-3xl border border-line bg-mist p-6 shadow-card">
@@ -25,10 +23,10 @@ export function AboutSection() {
               <strong className="text-ink">Kind</strong> — Independent product studio
             </li>
             <li>
-              <strong className="text-ink">Flagship</strong> — GradMate for iPhone
+              <strong className="text-ink">Flagship</strong> — Reel Studio for iPhone
             </li>
             <li>
-              <strong className="text-ink">Stack</strong> — SwiftUI, Core Data, Firebase
+              <strong className="text-ink">Stack</strong> — SwiftUI, AVFoundation
             </li>
             <li>
               <strong className="text-ink">Contact</strong> —{" "}
@@ -38,7 +36,7 @@ export function AboutSection() {
             </li>
           </ul>
           <Link href="/apps/" className="mt-6 inline-block text-sm font-semibold text-accent">
-            See the app hub →
+            Explore Reel Studio
           </Link>
         </aside>
       </div>

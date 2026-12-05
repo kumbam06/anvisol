@@ -9,11 +9,11 @@ const display = Fraunces({ subsets: ["latin"], variable: "--font-display" });
 
 export const metadata: Metadata = {
   title: {
-    default: "AnviLabs — GradMate for iOS",
+    default: "Reel Studio for iPhone · AnviLabs",
     template: "%s · AnviLabs"
   },
   description:
-    "AnviLabs is an independent iOS product studio. GradMate builds ATS resumes and cover letters, Pomodoro focus, and peer study chat.",
+    "Reel Studio is an iPhone editor from AnviLabs for making short videos with photos, text, audio, and reusable edits.",
   icons: {
     icon: [
       { url: "/favicon.ico" },

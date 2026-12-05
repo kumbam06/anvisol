@@ -8,7 +8,7 @@ import { NavCta } from "./NavCta";
 import { ThemeToggle } from "./ThemeToggle";
 
 const items = [
-  { href: "/apps/", label: "Apps" },
+  { href: "/#reel-studio", label: "Reel Studio" },
   { href: "/#features", label: "Features" },
   { href: "/about/", label: "About" },
   { href: "/support/", label: "Support" }

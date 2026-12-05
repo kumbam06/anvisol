@@ -9,9 +9,9 @@ export function StoreActions({ className = "" }: Props) {
     <div className={`flex flex-wrap items-center gap-3 ${className}`}>
       <a
         href={betaInterestHref}
-        className="rounded-full bg-accent px-5 py-3 text-sm font-semibold text-white shadow-card transition hover:-translate-y-0.5"
+        className="rounded-full bg-solid px-5 py-3 text-sm font-semibold text-solid-fg shadow-card transition hover:-translate-y-0.5"
       >
-        Email me about the beta
+        Ask about availability
       </a>
     </div>
   );
