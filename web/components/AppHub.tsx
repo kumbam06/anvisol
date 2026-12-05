@@ -1,38 +1,17 @@
 import Link from "next/link";
-import { apps } from "@/lib/apps";
+import { reelStudio } from "@/lib/apps";
 
 export function AppHub() {
   return (
-    <section id="apps" className="mx-auto max-w-6xl px-4 py-20">
-      <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Product hub</p>
-      <h2 className="mt-2 font-display text-4xl">Apps from the lab</h2>
-      <p className="mt-3 max-w-xl text-mute">
-        GradMate is in development, with two more iOS tools in the lab.
-      </p>
-      <div className="mt-10 grid gap-5 md:grid-cols-3">
-        {apps.map((app) => (
-          <article
-            key={app.slug}
-            className="rounded-3xl border border-line bg-paper p-6 shadow-card transition duration-300 hover:-translate-y-1"
-          >
-            <div className="flex items-center justify-between gap-3">
-              <span
-                className={`rounded-full px-3 py-1 text-xs font-semibold ${
-                  app.status === "development" ? "bg-accent/15 text-accent" : "bg-mist text-mute"
-                }`}
-              >
-                {app.status === "development" ? "In development" : "Coming soon / In Lab"}
-              </span>
-              <span className="text-xs text-mute">{app.platform}</span>
-            </div>
-            <h3 className="mt-5 font-display text-2xl">{app.name}</h3>
-            <p className="mt-2 text-sm text-mute">{app.summary}</p>
-            <Link href={app.href} className="mt-6 inline-block text-sm font-semibold text-accent">
-              {app.status === "development" ? "Learn about GradMate →" : "In the lab"}
-            </Link>
-          </article>
-        ))}
-      </div>
+    <section className="mx-auto max-w-6xl px-4 pb-20 pt-8">
+      <article className="max-w-xl rounded-3xl border border-line bg-paper p-6 shadow-card">
+        <p className="text-sm font-semibold text-accent">{reelStudio.status} · {reelStudio.platform}</p>
+        <h2 className="mt-3 font-display text-3xl">{reelStudio.name}</h2>
+        <p className="mt-3 text-mute">{reelStudio.summary}</p>
+        <Link href="/#reel-studio" className="mt-6 inline-block font-semibold text-accent underline underline-offset-4">
+          Explore Reel Studio
+        </Link>
+      </article>
     </section>
   );
 }

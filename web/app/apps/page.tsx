@@ -10,10 +10,9 @@ export default function AppsPage() {
     <main>
       <div className="mx-auto max-w-6xl px-4 pt-16">
         <p className="text-xs font-semibold uppercase tracking-[0.18em] text-accent">Catalog</p>
-        <h1 className="mt-2 font-display text-5xl">Every AnviLabs app</h1>
+        <h1 className="mt-2 font-display text-5xl">Reel Studio for iPhone</h1>
         <p className="mt-4 max-w-2xl text-mute">
-          We do not take client retainers or sell website packages. This hub is only for products we design, ship, and
-          own.
+          The short-video editor in development at AnviLabs.
         </p>
       </div>
       <AppHub />
