@@ -19,7 +19,7 @@ export function Footer() {
           <ul className="mt-3 grid gap-2 text-mute">
             <li>
               <Link className="hover:text-ink" href="/privacy/">
-                Privacy inquiries
+                Privacy policy
               </Link>
             </li>
             <li>
