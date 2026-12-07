@@ -1,6 +1,6 @@
 import { AboutSection } from "@/components/AboutSection";
 import { FeatureGrid } from "@/components/FeatureGrid";
-import { PhoneMock } from "@/components/PhoneMock";
+import { ReelPlayground, ReelScreens } from "@/components/PhoneMock";
 import { StoreActions } from "@/components/StoreActions";
 
 export default function HomePage() {
@@ -17,9 +17,13 @@ export default function HomePage() {
           </p>
           <p className="mt-5 text-sm font-semibold text-accent">In development · Not on the App Store yet</p>
           <StoreActions className="mt-4" />
+          <a className="mt-4 inline-flex min-h-11 items-center gap-2 font-semibold text-accent underline decoration-current/40 underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4" href="#reel-demo">
+            Try the reel demo <span aria-hidden="true">↓</span>
+          </a>
         </div>
-        <PhoneMock />
+        <ReelScreens />
       </section>
+      <ReelPlayground />
       <FeatureGrid />
       <AboutSection />
     </main>
